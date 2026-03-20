@@ -1,0 +1,7 @@
+# ComfyUI-UCLADaily dependencies
+#
+# REQUIRED: None — all nodes use Python stdlib only (urllib, xml, re, json).
+# ComfyUI itself provides the runtime.
+#
+# OPTIONAL (better HTTP error handling if available):
+# requests>=2.28.0

@@ -1,0 +1,22 @@
+[project]
+name = "comfyui-ucla-daily"
+version = "1.0.0"
+description = "ComfyUI custom node pack for aggregating UCLA campus news, events, and daily briefs."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Jeffrey A. Brick" },
+]
+
+[project.urls]
+Repository = "https://github.com/jbrick2070/ComfyUI-UCLADaily"
+
+[tool.comfy]
+PublisherId = "jbrick2070"
+DisplayName = "UCLA Daily"
+Icon = ""
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.backends._legacy:_Backend"
